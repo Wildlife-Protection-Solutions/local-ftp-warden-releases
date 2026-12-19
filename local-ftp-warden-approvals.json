@@ -1,6 +1,6 @@
 {
  "format": 1,
- "issued": "2026-12-18T10:03:15Z",
+ "issued": "2026-12-19T11:40:04Z",
  "kind": "local-ftp-warden-approvals",
  "paused": false,
  "program": [
@@ -10,14 +10,14 @@
    "version": "1.2.0"
   },
   {
-   "approved": "2026-12-18T10:03:15Z",
+   "approved": "2026-12-19T11:40:04Z",
    "ring": "all",
-   "version": "1.2.0"
+   "version": "1.2.1"
   }
  ],
  "rings": {
   "pilot": [],
   "test": []
  },
- "serial": 4
+ "serial": 5
 }
